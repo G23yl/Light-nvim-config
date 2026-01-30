@@ -52,5 +52,13 @@ return {
             },
           },
         },
+        window = {
+            width = 30
+        },
+        git_status = {
+            window = {
+                position = "float",
+            }
+        }
     }
 }
