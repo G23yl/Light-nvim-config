@@ -30,3 +30,6 @@ vim.o.winborder = "rounded"
 opt.completeopt = { "menu", "menuone", "noselect" }
 opt.conceallevel = 0
 
+opt.showmode = false
+opt.showcmd = false
+opt.cmdheight = 1
