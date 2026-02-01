@@ -33,10 +33,6 @@ return {
           },
         },
         completion = {
-            ghost_text = {
-                enabled = true,
-                show_with_menu = true,
-            },
           menu = {
               auto_show = true,
             border = "rounded",
