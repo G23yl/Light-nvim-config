@@ -21,3 +21,12 @@ opt.smartindent = true -- Insert indents automatically
 opt.smoothscroll = true
 opt.termguicolors = true
 opt.wrap = true
+opt.hlsearch = true
+opt.incsearch = true
+opt.autoindent = true
+opt.smartindent = true
+vim.o.winborder = "rounded"
+
+opt.completeopt = { "menu", "menuone", "noselect" }
+opt.conceallevel = 0
+
